@@ -1,0 +1,52 @@
+# .gitignore for PQ Toolkit
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ruff cache
+.ruff_cache/
+
+# Generated results (keep sample outputs; ignore bulk)
+results/
+!results/.gitkeep
+
+# Data files (large)
+data/
+!data/.gitkeep
+
+# C++ build artifacts
+cpp_core/build/
+*.pyd
+pqcore*.so
+pqcore*.pyd
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

@@ -1,0 +1,19 @@
+# Sampling frequency in Hz (10 000 samples per second)
+fs: 10000
+
+# Nominal power system frequency in Hz
+f0: 50
+
+# Record length in fundamental cycles (10 cycles = 0.2 s at 50 Hz)
+n_cycles: 10
+
+# SNR range for additive white Gaussian noise (dB)
+snr_db_range:
+  - 20
+  - 50
+
+# Global random seed – same seed → same output
+seed: 42
+
+# Samples per disturbance class when building the full dataset
+n_samples_per_class: 1000
